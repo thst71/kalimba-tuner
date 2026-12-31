@@ -4,7 +4,7 @@ kalimba-tuner is a macOS app that guides the tuning of a 21-key kalimba, key by 
 
 ## Download
 
-Every [release](https://github.com/the-finest-info/kalimba-tuner/releases) carries the app as
+Every [release](https://github.com/thst71/kalimba-tuner/releases) carries the app as
 `KalimbaTuner-<version>.zip` (Apple Silicon, macOS 14 or later). Unpack it and move
 `KalimbaTuner.app` to Applications. The app has no Developer ID signature: on the first start
 macOS refuses it; allow it once under System Settings > Privacy & Security > Open Anyway.
@@ -28,7 +28,7 @@ Kalimba Tuner > Settings.
 ## Development
 
 Development follows [AGENTS.md](AGENTS.md) and the vendored
-[agent-skills](https://github.com/the-finest-info/agent-skills) library in `.agents/skills/`
+[agent-skills](https://github.com/thst71/agent-skills) library in `.agents/skills/`
 (`make check` is the quality gate, `make blackbox` the blackbox tests). The specification starts
 at [SPEC.md](SPEC.md) and the masters `specification-web.adoc`, `architecture-web.adoc`,
 `tech-specification-web.adoc` and `backlog-web.adoc`; releases publish them rendered.
